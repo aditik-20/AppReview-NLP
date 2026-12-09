@@ -9,7 +9,7 @@ from sklearn.feature_extraction.text import ENGLISH_STOP_WORDS, CountVectorizer
 
 # ---------------- PAGE CONFIG ----------------
 st.set_page_config(
-    page_title="AppReview AI",
+    page_title="Spotify Review",
     page_icon="🎧",
     layout="wide",
     initial_sidebar_state="expanded"
